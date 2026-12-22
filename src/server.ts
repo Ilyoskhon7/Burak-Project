@@ -1,3 +1,6 @@
-console.log("executed");
+import dotenv from "dotenv";
+dotenv.config();
 
-const person: string = "BEN";
+console.log("Port", process.env.PORT);
+
+console.log("MONGO URL", process.env.MONGO_URL);
