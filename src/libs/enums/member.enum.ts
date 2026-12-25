@@ -1,6 +1,6 @@
 export enum MemberType {
   USER = "USER",
-  RESTOURANT = "RESTOURANT",
+  RESTAURANT = "RESTAURANT",
 }
 
 export enum MemberStatus {

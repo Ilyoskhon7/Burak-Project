@@ -1,4 +1,4 @@
-import { Request, Response } from "express";
+import express, { Request, Response } from "express";
 import { T } from "../libs/types/common";
 import MemberService from "../models/member.service";
 
@@ -6,24 +6,25 @@ const restaurantController: T = {};
 
 restaurantController.goHome = (req: Request, res: Response) => {
   try {
-    res.send("Home page");
+    res.send("home page");
   } catch (err) {
-    console.log("Error, goHome", err);
+    console.log("Error, goHome:", err);
   }
 };
 
 restaurantController.getLogin = (req: Request, res: Response) => {
   try {
-    res.send("Login page");
+    res.send("login page ");
   } catch (err) {
-    console.log("Error, getLogin", err);
+    console.log("Error, getLogin:", err);
   }
 };
+
 restaurantController.getSignup = (req: Request, res: Response) => {
   try {
-    res.send("Signup page");
+    res.send("Signup page ");
   } catch (err) {
-    console.log("Error, getSignup", err);
+    console.log("Error, getSignup:", err);
   }
 };
 
