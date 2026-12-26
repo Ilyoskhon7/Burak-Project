@@ -1,11 +1,14 @@
 import express, { Request, Response } from "express";
 import { T } from "../libs/types/common";
 import MemberService from "../models/member.service";
+import { log } from "console";
 
 const restaurantController: T = {};
 
 restaurantController.goHome = (req: Request, res: Response) => {
   try {
+    console.log("goHome");
+
     res.send("home page");
   } catch (err) {
     console.log("Error, goHome:", err);
