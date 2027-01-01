@@ -25,14 +25,29 @@
 // u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin.
 // MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
 
-function objectToArray(obj) {
-  const result = [];
+// function objectToArray(obj) {
+//   const result = [];
 
-  for (const key in obj) {
-    result.push([key, obj[key]]);
-  }
+//   for (const key in obj) {
+//     result.push([key, obj[key]]);
+//   }
 
-  return result;
+//   return result;
+// }
+
+// console.log(objectToArray({ a: 10, b: 20 }));
+
+// //Q-TASK
+
+// Shunday function yozing, u 2 ta parametrgga ega bolib birinchisi object,
+//  ikkinchisi string. Agar string parametr objectni propertysi bolsa true bolmasa
+//  false qaytarsin. MASALAN: hasProperty({name: "BMW", model: "M3"}, "model")
+// return true; hasProperty({name: "BMW", model: "M3"}, "year") return false.
+
+// @MITASK
+
+function hasProperty(obj, key) {
+  return Object.hasOwn(obj, key);
 }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
